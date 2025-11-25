@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Hari Guru 2025 - Bu Erlina Mareta Dhenny</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+         :root {
+            --primary: #3498db;
+            --secondary: #2980b9;
+            --accent: #1abc9c;
+            --light-blue: #a8e6ff;
+            --light-blue-2: #d1f0ff;
+            --white: #ffffff;
+            --glass: rgba(255, 255, 255, 0.2);
+            --glass-border: rgba(255, 255, 255, 0.3);
+            --glass-dark: rgba(255, 255, 255, 0.1);
+            --text: #2c3e50;
+            --text-secondary: #34495e;
+            --shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            --gradient: linear-gradient(135deg, var(--primary), var(--secondary));
+            --gradient-light: linear-gradient(135deg, var(--light-blue), var(--light-blue-2));
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f9ff, #e1f0ff, #d4e9ff);
+            color: var(--text);
+            overflow-x: hidden;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* Header Styles */
+        
+        header {
+            padding: 60px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header-content {
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 50px 40px;
+            box-shadow: var(--shadow);
+            transform: translateY(0);
+            transition: transform 0.5s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header-content::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient);
+        }
+        
+        header:hover .header-content {
+            transform: translateY(-10px);
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            font-weight: 700;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: var(--text);
+            font-weight: 600;
+        }
+        
+        .teacher-name {
+            font-size: 2.5rem;
+            background: linear-gradient(to right, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 15px 0;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+            color: var(--text-secondary);
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        /* Section Styles */
+        
+        section {
+            padding: 80px 0;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+        
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2.5rem;
+            position: relative;
+            font-weight: 600;
+            color: var(--text);
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 5px;
+            background: var(--gradient);
+            border-radius: 5px;
+        }
+        /* Gallery Styles */
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .photo-card {
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all 0.4s ease;
+            position: relative;
+            height: 380px;
+            perspective: 1000px;
+        }
+        
+        .photo-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .photo-card img {
+            width: 100%;
+            height: 70%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .photo-card:hover img {
+            transform: scale(1.08);
+        }
+        
+        .photo-caption {
+            padding: 20px;
+            height: 30%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-style: italic;
+            background: var(--glass-dark);
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+        /* Form Styles */
+        
+        .form-container {
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 50px 40px;
+            box-shadow: var(--shadow);
+            max-width: 700px;
+            margin: 0 auto;
+            position: relative;
+        }
+        
+        .form-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient);
+            border-radius: 24px 24px 0 0;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 500;
+            color: var(--text-secondary);
+        }
+        
+        input,
+        textarea {
+            width: 100%;
+            padding: 15px 20px;
+            border: none;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.3);
+            color: var(--text);
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        input::placeholder,
+        textarea::placeholder {
+            color: rgba(44, 62, 80, 0.6);
+        }
+        
+        input:focus,
+        textarea:focus {
+            outline: none;
+            background: rgba(255, 255, 255, 0.4);
+            box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.3);
+            border-color: var(--primary);
+        }
+        
+        textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px 35px;
+            background: var(--gradient);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+        }
+        
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .btn i {
+            margin-left: 10px;
+            font-size: 1.2rem;
+        }
+        /* Footer Styles */
+        
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 60px;
+            border-top: 1px solid var(--glass-border);
+            font-size: 0.95rem;
+            opacity: 0.8;
+            color: var(--text-secondary);
+        }
+        /* Music Player */
+        
+        .music-player {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            border-radius: 50px;
+            padding: 12px 25px;
+            display: flex;
+            align-items: center;
+            box-shadow: var(--shadow);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        
+        .music-player:hover {
+            transform: translateY(-5px);
+        }
+        
+        .music-info {
+            margin-right: 15px;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+        
+        .music-controls {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .music-controls button {
+            background: none;
+            border: none;
+            color: var(--primary);
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .music-controls button:hover {
+            background: rgba(52, 152, 219, 0.1);
+            color: var(--secondary);
+        }
+        /* Responsive Styles */
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            h2 {
+                font-size: 1.8rem;
+            }
+            .teacher-name {
+                font-size: 2rem;
+            }
+            .gallery {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+            .form-container {
+                padding: 40px 25px;
+            }
+            .music-player {
+                bottom: 15px;
+                right: 15px;
+                left: 15px;
+                justify-content: space-between;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 2rem;
+            }
+            .header-content {
+                padding: 40px 25px;
+            }
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+        /* 3D Effect and Floating Elements */
+        
+        .floating-elements {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: -1;
+        }
+        
+        .floating-element {
+            position: absolute;
+            background: rgba(168, 230, 255, 0.4);
+            border-radius: 50%;
+            animation: float 20s infinite linear;
+        }
+        
+        @keyframes float {
+            0% {
+                transform: translateY(0) rotate(0deg);
+            }
+            100% {
+                transform: translateY(-1000px) rotate(720deg);
+            }
+        }
+        /* Custom Scrollbar */
+        
+         ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+         ::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 5px;
+        }
+        
+         ::-webkit-scrollbar-thumb {
+            background: var(--gradient);
+            border-radius: 5px;
+        }
+        
+         ::-webkit-scrollbar-thumb:hover {
+            background: var(--secondary);
+        }
+        /* Heart Animation */
+        
+        .heart {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: var(--light-blue);
+            transform: rotate(45deg);
+            animation: pulse 2s infinite;
+            opacity: 0.7;
+        }
+        
+        .heart:before,
+        .heart:after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: var(--light-blue);
+            border-radius: 50%;
+        }
+        
+        .heart:before {
+            top: -10px;
+            left: 0;
+        }
+        
+        .heart:after {
+            top: 0;
+            left: -10px;
+        }
+        
+        @keyframes pulse {
+            0% {
+                transform: rotate(45deg) scale(1);
+            }
+            50% {
+                transform: rotate(45deg) scale(1.1);
+            }
+            100% {
+                transform: rotate(45deg) scale(1);
+            }
+        }
+        /* Scroll Indicator */
+        
+        .scroll-indicator {
+            margin-top: 30px;
+            animation: bounce 2s infinite;
+            color: var(--primary);
+        }
+        
+        @keyframes bounce {
+            0%,
+            20%,
+            50%,
+            80%,
+            100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+        /* Additional decorative elements */
+        
+        .decoration-circle {
+            position: absolute;
+            border-radius: 50%;
+            background: var(--gradient-light);
+            z-index: -1;
+        }
+        
+        .circle-1 {
+            width: 200px;
+            height: 200px;
+            top: 10%;
+            right: 5%;
+            opacity: 0.6;
+        }
+        
+        .circle-2 {
+            width: 150px;
+            height: 150px;
+            bottom: 15%;
+            left: 8%;
+            opacity: 0.4;
+        }
+        
+        .circle-3 {
+            width: 100px;
+            height: 100px;
+            top: 40%;
+            left: 5%;
+            opacity: 0.5;
+        }
+        
+        .circle-4 {
+            width: 120px;
+            height: 120px;
+            bottom: 25%;
+            right: 10%;
+            opacity: 0.3;
+        }
+        /* Wave decoration */
+        
+        .wave {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+            transform: rotate(180deg);
+            z-index: -1;
+        }
+        
+        .wave svg {
+            position: relative;
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 70px;
+        }
+        
+        .wave .shape-fill {
+            fill: rgba(168, 230, 255, 0.3);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Floating Background Elements -->
+    <div class="floating-elements">
+        <div class="floating-element" style="width: 80px; height: 80px; top: 10%; left: 5%;"></div>
+        <div class="floating-element" style="width: 120px; height: 120px; top: 20%; left: 80%;"></div>
+        <div class="floating-element" style="width: 60px; height: 60px; top: 60%; left: 10%;"></div>
+        <div class="floating-element" style="width: 100px; height: 100px; top: 70%; left: 70%;"></div>
+        <div class="floating-element" style="width: 90px; height: 90px; top: 40%; left: 40%;"></div>
+
+        <!-- Hearts -->
+        <div class="heart" style="top: 15%; left: 15%;"></div>
+        <div class="heart" style="top: 25%; left: 85%;"></div>
+        <div class="heart" style="top: 75%; left: 20%;"></div>
+        <div class="heart" style="top: 85%; left: 80%;"></div>
+    </div>
+
+    <!-- Decorative Circles -->
+    <div class="decoration-circle circle-1"></div>
+    <div class="decoration-circle circle-2"></div>
+    <div class="decoration-circle circle-3"></div>
+    <div class="decoration-circle circle-4"></div>
+
+    <!-- Wave Decoration -->
+    <div class="wave">
+        <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+        </svg>
+    </div>
+
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <h1>Selamat Hari Guru 2025</h1>
+                <h2>Untuk Ibu Guru Favoritku</h2>
+                <h2 class="teacher-name">Bu Erlina Mareta Dhenny</h2>
+                <p class="subtitle">Terima kasih atas segala ilmu, bimbingan, dan kasih sayang yang telah Ibu berikan. Jasamu akan selalu kami kenang sepanjang masa.</p>
+                <div class="scroll-indicator">
+                    <i class="fas fa-chevron-down fa-2x"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <div class="container">
+            <h2 class="section-title">Kenangan Indah Bersama Bu Guru</h2>
+            <div class="gallery">
+                <!-- Photo 1 -->
+                <div class="photo-card">
+                    <img src="assets/images/fotbar1.jpg" udio/ alt="Bu Guru mengajar di kelas">
+                    <div class="photo-caption">
+                        "Momen ketika Ibu foto bersama di hari guru"
+                    </div>
+                </div>
+
+                <!-- Photo 2 -->
+                <div class="photo-card">
+                    <img src="assets/images/fotbar2.jpg" alt="Bu Guru tersenyum">
+                    <div class="photo-caption">
+                        "Senyuman Ibu yang selalu membuat kami semangat belajar"
+                    </div>
+                </div>
+
+                <!-- Photo 3 -->
+                <div class="photo-card">
+                    <img src="assets/images/fotbar3.jpg" alt="Bu Guru di perpustakaan">
+                    <div class="photo-caption">
+                        "Ibu yang selalu mendorong kami untuk mencintai buku dan pengetahuan"
+                    </div>
+                </div>
+
+                <!-- Photo 4 -->
+                <div class="photo-card">
+                    <img src="assets/images/bimtek.jpg" alt="Bu Guru menjelaskan di papan tulis">
+                    <div class="photo-caption">
+                        "Pengalaman dan jam terbang yang sudah banyak, membuat kami percaya dengan kemampuan Ibu"
+                    </div>
+                </div>
+
+                <!-- Photo 5 -->
+                <div class="photo-card">
+                    <img src="assets/images/upacara.jpg" alt="Bu Guru dengan siswa">
+                    <div class="photo-caption">
+                        "Ibu tidak hanya mengajar, tetapi juga membimbing karakter kami"
+                    </div>
+                </div>
+
+                <!-- Photo 6 -->
+                <div class="photo-card">
+                    <img src="assets/images/bimtek2.jpg" alt="Bu Guru di laboratorium">
+                    <div class="photo-caption">
+                        "Hasil karya dari ibu yang selalu membuat kami kagum"
+                    </div>
+                </div>
+
+                <!-- Photo 7 -->
+                <div class="photo-card">
+                    <img src="assets/images/dirijen.jpg" alt="Bu Guru di acara sekolah">
+                    <div class="photo-caption">
+                        "Ibu selalu hadir dalam setiap momen penting kami"
+                    </div>
+                </div>
+
+                <!-- Photo 8 -->
+                <div class="photo-card">
+                    <img src="assets/images/batik.jpg" alt="Bu Guru memberikan motivasi">
+                    <div class="photo-caption">
+                        "Kata-kata motivasi Ibu yang selalu menginspirasi"
+                    </div>
+                </div>
+
+                <!-- Photo 9 -->
+                <div class="photo-card">
+                    <img src="assets/images/nganter_anak_lomba.jpg" alt="Bu Guru di luar kelas">
+                    <div class="photo-caption">
+                        "Pelajaran kehidupan yang Ibu ajarkan di luar ruang kelas"
+                    </div>
+                </div>
+
+                <!-- Photo 10 -->
+                <!-- <div class="photo-card">
+                    <img src="https://images.unsplash.com/photo-1524178234883-0e7c16b0a9e8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Bu Guru dengan prestasi siswa">
+                    <div class="photo-caption">
+                        "Kebanggaan Ibu pada setiap prestasi yang kami raih"
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Message Form Section -->
+    <section id="message">
+        <div class="container">
+            <h2 class="section-title">Kirim Feedback Ucapan</h2>
+            <div class="form-container">
+                <form id="greeting-form">
+                    <div class="form-group">
+                        <label for="name">Nama Anda</label>
+                        <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Ucapan untuk Bu Erlina</label>
+                        <textarea id="message" name="message" placeholder="Tuliskan ucapan dan kesan untuk pembuat..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Kirim via WhatsApp <i class="fab fa-whatsapp"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>Dibuat Moh Nur Huda dengan penuh kasih untuk Bu Erlina Mareta Dhenny - Selamat Hari Guru 2025 💙</p>
+        </div>
+    </footer>
+
+    <!-- Music Player -->
+    <div class="music-player">
+        <div class="music-info">
+            <span>Kasih - Aera</span>
+        </div>
+        <div class="music-controls">
+            <button id="play-pause"><i class="fas fa-pause"></i></button>
+            <button id="mute"><i class="fas fa-volume-up"></i></button>
+        </div>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="bg-music" loop autoplay>
+        <source src="assets/audio/Kasih.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung elemen audio.
+    </audio>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Fade in on scroll
+        const sections = document.querySelectorAll('section');
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+
+        // Music player functionality
+        const audio = document.getElementById('bg-music');
+        const playPauseBtn = document.getElementById('play-pause');
+        const muteBtn = document.getElementById('mute');
+
+        // Force autoplay immediately on page load
+        window.addEventListener('load', function() {
+            // Set volume to 50% for better user experience
+            audio.volume = 0.5;
+
+            // Play audio immediately
+            const playAudio = () => {
+                audio.play().then(() => {
+                    console.log('Audio started playing successfully');
+                    playPauseBtn.innerHTML = '<i class="fas fa-pause"></i>';
+                }).catch(e => {
+                    console.log('Autoplay failed, trying with user interaction:', e);
+                    // If autoplay fails, try again after user interaction
+                    document.body.addEventListener('click', function tryPlay() {
+                        audio.play().then(() => {
+                            console.log('Audio started after user interaction');
+                            playPauseBtn.innerHTML = '<i class="fas fa-pause"></i>';
+                        }).catch(err => {
+                            console.log('Still cannot play audio:', err);
+                        });
+                        document.body.removeEventListener('click', tryPlay);
+                    });
+                });
+            };
+
+            playAudio();
+        });
+
+        playPauseBtn.addEventListener('click', function() {
+            if (audio.paused) {
+                audio.play();
+                playPauseBtn.innerHTML = '<i class="fas fa-pause"></i>';
+            } else {
+                audio.pause();
+                playPauseBtn.innerHTML = '<i class="fas fa-play"></i>';
+            }
+        });
+
+        muteBtn.addEventListener('click', function() {
+            audio.muted = !audio.muted;
+            muteBtn.innerHTML = audio.muted ?
+                '<i class="fas fa-volume-mute"></i>' :
+                '<i class="fas fa-volume-up"></i>';
+        });
+
+        // Form submission to WhatsApp
+        document.getElementById('greeting-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('name').value;
+            const message = document.getElementById('message').value;
+
+            const whatsappMessage = `Halo, saya ${name}. ${message}, Terimakasih atas ucapannya`;
+            const encodedMessage = encodeURIComponent(whatsappMessage);
+
+            // Replace with actual WhatsApp number
+            const whatsappURL = `https://wa.me/+62881036512164?text=${encodedMessage}`;
+
+            window.open(whatsappURL, '_blank');
+        });
+
+        // Mouse hover effect for photo cards
+        document.querySelectorAll('.photo-card').forEach(card => {
+            card.addEventListener('mousemove', function(e) {
+                const rect = this.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+
+                const angleY = (x - centerX) / 25;
+                const angleX = (centerY - y) / 25;
+
+                this.style.transform = `perspective(1000px) rotateX(${angleX}deg) rotateY(${angleY}deg) translateY(-15px)`;
+            });
+
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) translateY(0)';
+            });
+        });
+
+        // Add floating hearts randomly
+        function createFloatingHearts() {
+            const container = document.querySelector('.floating-elements');
+            for (let i = 0; i < 5; i++) {
+                const heart = document.createElement('div');
+                heart.classList.add('heart');
+                heart.style.left = `${Math.random() * 90 + 5}%`;
+                heart.style.top = `${Math.random() * 90 + 5}%`;
+                heart.style.animationDelay = `${Math.random() * 2}s`;
+                container.appendChild(heart);
+            }
+        }
+
+        createFloatingHearts();
+    </script>
+</body>
+
+</html>
